@@ -24,25 +24,27 @@ document.addEventListener('DOMContentLoaded', () => {
   burger.addEventListener('click', () => {
     const open = navLinks.classList.toggle('is-open');
     burger.setAttribute('aria-expanded', open);
-    navLinks.style.display = open ? 'flex' : '';
   });
   navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
     navLinks.classList.remove('is-open');
-    navLinks.style.display = '';
+    burger.setAttribute('aria-expanded', 'false');
   }));
 
-  /* ---------- Marquee word cycle ---------- */
+  /* ---------- Marquee word cycle (index.html only) ---------- */
   const words = [document.getElementById('word1'), document.getElementById('word2'), document.getElementById('word3')];
-  let wIndex = 0;
-  function cycleWords(){
-    words.forEach(w => w.classList.remove('is-current'));
-    words[wIndex].classList.add('is-current');
-    wIndex = (wIndex + 1) % words.length;
+  if (words.every(Boolean)) {
+    let wIndex = 0;
+    function cycleWords(){
+      words.forEach(w => w.classList.remove('is-current'));
+      words[wIndex].classList.add('is-current');
+      wIndex = (wIndex + 1) % words.length;
+    }
+    cycleWords();
+    setInterval(cycleWords, 1800);
   }
-  cycleWords();
-  setInterval(cycleWords, 1800);
 
-  /* ---------- Content data ---------- */
+  /* ---------- Content data + grids + tabs + lightbox (work.html only) ---------- */
+  if (document.getElementById('graphicsCategories')) {
   const graphicsCategories = [
     {
       name: 'Posters',
@@ -209,24 +211,26 @@ document.addEventListener('DOMContentLoaded', () => {
   lightboxClose.addEventListener('click', closeLightbox);
   lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+  } // end work.html guard
 
-  /* ---------- Contact form (mailto fallback) ---------- */
+  /* ---------- Contact form (contact.html only) ---------- */
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const type = document.getElementById('projectType').value;
-    const message = document.getElementById('message').value.trim();
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const type = document.getElementById('projectType').value;
+      const message = document.getElementById('message').value.trim();
 
-    const subject = encodeURIComponent(`Project inquiry — ${type}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\nProject type: ${type}\n\nDetails:\n${message}`
-    );
-    window.location.href = `mailto:ezza.fatima@example.com?subject=${subject}&body=${body}`;
-    status.textContent = "Opening your email app… if nothing happens, email me directly.";
-  });
+      const waText = encodeURIComponent(
+        `Hi Ezza! I'd like to talk about a project.\nName: ${name}\nEmail: ${email}\nProject type: ${type}\n\nDetails:\n${message}`
+      );
+      window.open(`https://wa.me/923004276136?text=${waText}`, '_blank');
+      status.textContent = "Opening WhatsApp with your details… if nothing happens, message me directly.";
+    });
+  }
 
   /* ---------- Scroll reveal ---------- */
   const revealObserver = new IntersectionObserver((entries) => {

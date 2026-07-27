@@ -9,22 +9,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" href="assets/branding/logo.jpeg">
 </head>
 <body>
 
 <!-- ===== PRELOADER / INTRO ===== -->
 <div id="preloader">
-  <div class="preloader__mark">EF<span class="dot">.</span></div>
+  <img src="assets/branding/logo.jpeg" alt="Ezza Fatima" class="preloader__logo">
   <div class="preloader__bar"><span></span></div>
 </div>
+
+
 
 <!-- ===== CUSTOM CURSOR TICK (decorative) ===== -->
 <div class="noise-overlay" aria-hidden="true"></div>
 
+
+
 <!-- ===== NAV ===== -->
 <header class="nav" id="top">
   <div class="nav__inner">
-    <a href="#top" class="nav__logo">EF<span class="dot">.</span></a>
+    <a href="#top" class="nav__logo"><img src="assets/branding/logo.jpeg" alt="Ezza Fatima" class="nav__logo-img"></a>
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -42,6 +47,8 @@
 <!-- ===== HERO ===== -->
 <section class="hero">
   <div class="hero__bg-grid" aria-hidden="true"></div>
+  <div class="blob blob--1" aria-hidden="true"></div>
+  <div class="blob blob--2" aria-hidden="true"></div>
   <div class="hero__inner">
     <div class="hero__copy">
       <p class="eyebrow"><span class="eyebrow__tick">// </span>Portfolio — 2026</p>
@@ -94,7 +101,8 @@
   </div>
 </section>
 
-<!-- ===== TIMELINE RULE DIVIDER ===== -->
+
+
 <div class="ruler" aria-hidden="true"></div>
 
 <!-- ===== ABOUT ===== -->
@@ -149,6 +157,10 @@
 
 <div class="ruler" aria-hidden="true"></div>
 
+
+
+<div class="ruler" aria-hidden="true"></div>
+
 <!-- ===== SKILLS ===== -->
 <section class="skills" id="skills">
   <div class="section-inner">
@@ -196,6 +208,10 @@
 
 <div class="ruler" aria-hidden="true"></div>
 
+
+
+<div class="ruler" aria-hidden="true"></div>
+
 <!-- ===== WORK ===== -->
 <section class="work" id="work">
   <div class="section-inner">
@@ -204,7 +220,6 @@
 
     <div class="tabs reveal" role="tablist">
       <button class="tab is-active" data-tab="graphics" role="tab" aria-selected="true">Graphic Design</button>
-      <button class="tab" data-tab="videos" role="tab" aria-selected="false">Video Editing</button>
       <button class="tab" data-tab="projects" role="tab" aria-selected="false">Projects</button>
     </div>
 
@@ -213,17 +228,29 @@
       <div id="graphicsCategories"></div>
     </div>
 
-    <!-- VIDEOS PANEL -->
-    <div class="tab-panel" id="panel-videos" role="tabpanel">
-      <div class="grid grid--videos" id="videosGrid"></div>
-    </div>
-
     <!-- PROJECTS PANEL -->
     <div class="tab-panel" id="panel-projects" role="tabpanel">
       <div class="grid grid--projects" id="projectsGrid"></div>
     </div>
   </div>
 </section>
+
+<div class="ruler" aria-hidden="true"></div>
+
+
+
+<!-- ===== REELS ===== -->
+<section class="reels-section" id="reels">
+  <div class="section-inner">
+    <p class="eyebrow"><span class="eyebrow__tick">// </span>Reels</p>
+    <h2 class="section-title reveal">Video editing reels</h2>
+    <div class="grid grid--videos" id="videosGrid"></div>
+  </div>
+</section>
+
+<div class="ruler" aria-hidden="true"></div>
+
+
 
 <div class="ruler" aria-hidden="true"></div>
 
@@ -278,6 +305,8 @@
 
 <div class="ruler" aria-hidden="true"></div>
 
+
+
 <!-- ===== CONTACT ===== -->
 <section class="contact" id="contact">
   <div class="section-inner contact__grid">
@@ -289,19 +318,27 @@
 
       <div class="contact__links reveal">
         <a href="mailto:ezzafatima776@gmail.com" class="contact__link">
+          <span class="contact__link-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
           <span class="contact__link-label mono">Email</span>
           <span>ezzafatima776@gmail.com</span>
         </a>
         <a href="https://wa.me/923004276136" target="_blank" rel="noopener" class="contact__link">
+          <span class="contact__link-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4C6 6.9 5.5 7.6 5.5 8.9c0 1.3 1 2.6 1.1 2.8.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3ZM12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Z"/></svg>
+          </span>
           <span class="contact__link-label mono">WhatsApp</span>
           <span>+92 300 427 6136</span>
         </a>
         <a href="https://www.linkedin.com/in/ezza-fatima-49b8a9394" target="_blank" rel="noopener" class="contact__link">
+          <span class="contact__link-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.6H3.6V20h3.3V8.6ZM5.3 3.6a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.4 20h-3.3v-5.8c0-1.4 0-3.1-1.9-3.1-1.9 0-2.2 1.5-2.2 3v5.9H9.7V8.6H13v1.6h.05c.45-.85 1.55-1.75 3.2-1.75 3.4 0 4.15 2.25 4.15 5.15V20Z"/></svg>
+          </span>
           <span class="contact__link-label mono">LinkedIn</span>
           <span>/in/ezza-fatima-49b8a9394</span>
         </a>
       </div>
-      <p class="contact__note">* Replace these with your real email, WhatsApp number and LinkedIn URL in <span class="mono">index.html</span>.</p>
     </div>
 
     <form class="contact__form reveal" id="contactForm">
@@ -332,25 +369,62 @@
   </div>
 </section>
 
+
+
 <!-- ===== FOOTER ===== -->
 <footer class="footer">
-  <div class="section-inner footer__inner">
-    <a href="#top" class="nav__logo">EF<span class="dot">.</span></a>
-    <p class="footer__text">Designer · Editor · Developer — built with care in Lahore.</p>
-    <div class="footer__socials">
-      <a href="mailto:ezzafatima776@gmail.com">Email</a>
-      <a href="https://wa.me/923004276136" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.linkedin.com/in/ezza-fatima-49b8a9394" target="_blank" rel="noopener">LinkedIn</a>
+  <div class="footer__card">
+    <div class="footer__top-row">
+      <div class="footer__brand">
+        <a href="#top" class="nav__logo"><img src="assets/branding/logo.jpeg" alt="Ezza Fatima" class="nav__logo-img"></a>
+        <p class="footer__text">Designer · Editor · Developer, built with care in Lahore.</p>
+        <div class="footer__socials">
+          <a href="mailto:ezzafatima776@gmail.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a href="https://wa.me/923004276136" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4C6 6.9 5.5 7.6 5.5 8.9c0 1.3 1 2.6 1.1 2.8.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.5-.3ZM12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ezza-fatima-49b8a9394" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.6H3.6V20h3.3V8.6ZM5.3 3.6a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.4 20h-3.3v-5.8c0-1.4 0-3.1-1.9-3.1-1.9 0-2.2 1.5-2.2 3v5.9H9.7V8.6H13v1.6h.05c.45-.85 1.55-1.75 3.2-1.75 3.4 0 4.15 2.25 4.15 5.15V20Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick links</h4>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+      </div>
+      <div class="footer__col">
+        <h4>Get in touch</h4>
+        <a href="mailto:ezzafatima776@gmail.com">Email</a>
+        <a href="https://wa.me/923004276136" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/ezza-fatima-49b8a9394" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer__col">
+        <h4>Others</h4>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="#top" class="footer__top">Back to top ↑</a>
+      </div>
     </div>
-    <a href="#top" class="footer__top mono">Back to top ↑</a>
+    <div class="footer__bottom-row">
+      <span>© 2026 Ezza Fatima. All rights reserved.</span>
+      <span>Designed &amp; built by Ezza Fatima</span>
+    </div>
   </div>
 </footer>
+
+
 
 <!-- ===== LIGHTBOX ===== -->
 <div class="lightbox" id="lightbox">
   <button class="lightbox__close" id="lightboxClose" aria-label="Close">✕</button>
   <div class="lightbox__content" id="lightboxContent"></div>
 </div>
+
+
 
 <script src="js/script.js"></script>
 </body>
